@@ -38,7 +38,7 @@
 ## 📊 GitHub statistics
 
 <div align="center">
-<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="49%" alt="Profile details and yearly contributions">
+<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile details and yearly contributions">
 <img src="profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Stars, commits, pull requests and issues">
 <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repositories per language">
 <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most committed languages">
@@ -47,7 +47,6 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekm000&bg_color=0d1117&color=00e5ff&line=39ff14&point=a371f7&hide_border=true" width="100%" alt="Contribution activity graph">
 
-<img src="https://github-profile-trophy.vercel.app/?username=abhishekm000&theme=matrix&no-frame=true&column=6" alt="GitHub trophies">
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -81,6 +80,8 @@
 | TryHackMe | [CryptoCypher](https://tryhackme.com/p/CryptoCypher) |
 
 ### Featured projects
+- [SECURE-QR](https://github.com/abhishekm000/SECURE-QR): encrypted QR messaging (AES-GCM, PBKDF2)
+- [Web Vulnerability Scanner](https://github.com/abhishekm000/web-vulnerability-scanner): security scanner in Python
 - [Smart Device Security Monitor](https://github.com/abhishekm000/Smart_Device_Security_Monitor)
 - [VisitorPass](https://github.com/abhishekm000/visitor-pass-gated-community-approval-with-OTP): OTP-based visitor approval (Java, Spring Boot)
 - [LifeFlow](https://github.com/abhishekm000/LifeFlow): productivity tracker with JWT login (FastAPI, React)
